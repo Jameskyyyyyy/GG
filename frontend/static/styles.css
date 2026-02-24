@@ -1,0 +1,28 @@
+:root {
+  --bg: #F8F9FA;
+  --panel: #FFFFFF;
+  --border: #E5E7EB;
+  --text: #111827;
+  --muted: #6B7280;
+  --accent: #FB8B1E;
+  --sidebar: #030303;
+}
+* { box-sizing: border-box; }
+body { margin:0; font-family:'Inter', system-ui, sans-serif; background:var(--bg); color:var(--text); }
+.shell { display:flex; min-height:100vh; }
+.sidebar { width:220px; background:var(--sidebar); color:#fff; padding:24px 16px; display:flex; flex-direction:column; }
+.sidebar h2 { margin:0 0 24px; font-size:20px; }
+.nav-item { display:flex; align-items:center; height:36px; border-radius:8px; padding:0 12px; margin-bottom:10px; background:rgba(255,255,255,0.05); color:#fff; font-size:14px; cursor:pointer; }
+.nav-item.active { background:rgba(255,255,255,0.2); color:var(--accent); }
+.main { flex:1; padding:32px; }
+.header { margin-bottom:16px; }
+.header h1 { font-size:28px; margin:4px 0; }
+.stats { display:flex; gap:12px; margin-bottom:16px; }
+.stat { background:var(--panel); border:1px solid var(--border); border-radius:12px; padding:16px; flex:1; box-shadow:0 2px 8px rgba(0,0,0,0.05); }
+.analysis, .campaigns, .job-setup { background:var(--panel); border:1px solid var(--border); border-radius:12px; padding:24px; margin-bottom:16px; }
+.table { width:100%; border-collapse:collapse; font-size:14px; }
+.table th, .table td { padding:8px 6px; border-bottom:1px solid #F0F0F0; }
+.table th { background:#F7F7F7; color:var(--muted); text-transform:uppercase; font-size:12px; }
+textarea, input { width:100%; padding:8px 10px; margin-bottom:10px; border:1px solid var(--border); border-radius:6px; font-family:inherit; }
+button { border:none; background:var(--accent); color:#fff; padding:10px 18px; border-radius:6px; cursor:pointer; font-weight:600; }
+</style>

@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>OutreachFlow</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="stylesheet" href="/static/styles.css">
+</head>
+<body>
+  <div class="shell">
+    <aside class="sidebar">
+      <h2>OutreachFlow</h2>
+      <div class="nav-item active">Dashboard</div>
+      <div class="nav-item">Campaigns</div>
+      <div class="nav-item">Templates</div>
+      <div class="nav-item">Billing</div>
+      <div class="nav-item">Account</div>
+      <div style="margin-top:auto; font-size:12px; color:#9CA3AF;">Help & Docs</div>
+    </aside>
+    <main class="main">
+      <div class="header">
+        <div class="breadcrumb">Bloomberg-Style Outreach Workflow</div>
+        <h1>Dashboard</h1>
+        <p>Overview of campaigns, templates, and outreach flow.</p>
+      </div>
+      <section class="hero">
+        <div class="stats">
+          <div class="stat"><div>Campaigns</div><strong>25</strong></div>
+          <div class="stat"><div>Selected</div><strong>63</strong></div>
+          <div class="stat"><div>Approved</div><strong>51</strong></div>
+          <div class="stat"><div>Sent</div><strong>8</strong></div>
+          <div class="stat"><div>Queued</div><strong>0</strong></div>
+        </div>
+      </section>
+      <section class="analysis">
+        <h3>Analysis</h3>
+        <p>Sent trend by day</p>
+        <div style="height:180px; border:1px solid #F0F0F0; border-radius:12px; background:#fff;"></div>
+      </section>
+      <section class="campaigns">
+        <h3>Campaigns</h3>
+        <table class="table">
+          <thead>
+            <tr><th>Name</th><th>Sent</th><th>Opens</th><th>Clicks</th><th>Status</th><th>Created</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>Goldman Sachs</td><td>0</td><td>0%</td><td>0%</td><td>draft</td><td>Feb 24, 2026</td></tr>
+            <tr><td>SMBC</td><td>0</td><td>0%</td><td>0%</td><td>draft</td><td>Feb 23, 2026</td></tr>
+          </tbody>
+        </table>
+      </section>
+      <section class="job-setup">
+        <h3>Job Setup</h3>
+        <p>Enter a job to generate contacts.</p>
+        <label>Job Name</label><input type="text" placeholder="Global Markets Summer Analyst">
+        <label>Company</label><input type="text" placeholder="Goldman Sachs">
+        <label>Location / City</label><input type="text" placeholder="New York, NY">
+        <label>JD Text</label><textarea rows="4" placeholder="Paste job description"></textarea>
+        <button>Next → Generate Contacts</button>
+      </section>
+    </main>
+  </div>
+</body>
+</html>
